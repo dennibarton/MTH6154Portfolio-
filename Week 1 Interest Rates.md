@@ -32,6 +32,32 @@ $$
 
 Here, $r$ is the annual nominal interest rate and $m$ is the number of times interest is compounded per year. We subtract 1 because the growth factor includes the original investment.
 
-*My example*
+The yield curve represents the average instantaneous interest rate over a given period. It tells us the constant rate that would produce the same final balance.
 
+$$
+\bar{r}(t)=\frac{1}{t}\int_0^t r(u)\,du
+$$
+Inflation reduces the purchasing power of money over time. The real interest rate measures how much our purchasing power has increased or decreased after accounting for inflation.
+
+$$
+i_{\text{real}}=\frac{1+i_{\text{eff}}}{1+\pi}-1
+$$
+
+Here, $\pi$ represents the annual inflation rate.
+
+*My example*
+A film society saves £2,400 for five years at 4.8% nominal interest, paid monthly. Equipment costs £2,400 today and rises in price by 3.2% a year. Will the savings cover it?
+
+$$
+A=P(1+r/m)^{mt}=2400(1+0.048/12)^{12\times5}\approx 3{,}049.54
+$$
+
+Compare both amounts in today's pounds.
+
+$$
+A_{\mathrm{real}}=\frac{A}{(1+\pi)^t}
+=\frac{2400(1+0.048/12)^{60}}{1.032^5}\approx 2{,}605.17
+$$
+
+Yes. The society has £205.17 left in today's money.
 *Solved Exercises*
