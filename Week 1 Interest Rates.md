@@ -9,7 +9,7 @@ An interest rate represents the cost of borrowing money or the return on savings
 Let $P$ be the initial sum borrowed, known as the principal, and $r$ the annual interest rate expressed as a decimal. After one year, the total amount owed is the principal plus the interest.
 
 $$
-P + rP = P(1+r) \tag{1}
+P + rP = P(1+r) \qquad (1)
 $$
 
 With simple interest, the bank calculates interest on the original deposit $P$ only. After $t$ years, the balance is
