@@ -5,6 +5,7 @@ Week 1 Interest Rates
 An interest rate represents the cost of borrowing money or the return on savings, expressed as a percentage of the initial sum. Unless otherwise stated, interest rates are assumed to be annualised, with interest compounded once per year. Banks charge interest on loans and pay interest on deposits, typically charging borrowers a higher rate than they pay savers.
 
 Let $P$ be the initial sum borrowed, known as the principal, and $r$ the annual interest rate expressed as a decimal. After one year, the total amount owed is the principal plus the interest.
+
 $$
 P + rP = P(1+r) \tag{1}
 $$
