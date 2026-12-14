@@ -37,6 +37,7 @@ The yield curve represents the average instantaneous interest rate over a given 
 $$
 \bar{r}(t)=\frac{1}{t}\int_0^t r(u)\,du
 $$
+
 Inflation reduces the purchasing power of money over time. The real interest rate measures how much our purchasing power has increased or decreased after accounting for inflation.
 
 $$
@@ -60,4 +61,5 @@ A_{\mathrm{real}}=\frac{A}{(1+\pi)^t}
 $$
 
 Yes. The society has £205.17 left in today's money.
+
 *Solved Exercises*
