@@ -1,6 +1,6 @@
 # Week 1 Interest Rates
 
-[Contents](./README.md)
+[Contents](../README.md)
 
 *Summary*
 
