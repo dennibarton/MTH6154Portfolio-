@@ -127,3 +127,5 @@ $$
 $$
 f_{1,3}=\sqrt{\frac{0.931}{0.785}}-1=8.90\%
 $$
+
+## [Excel Project](../Excel%20Projects/Week%204%20Bonds.xlsx)
