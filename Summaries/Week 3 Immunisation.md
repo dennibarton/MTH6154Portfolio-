@@ -3,7 +3,8 @@
 [Contents](../README.md)
 
 *Summary*
-Assets represent payments we expect to receive, whereas liabilities represent payments we owe. Immunisation aims to minimise the effect of changes in interest rates on the difference between their present values.
+
+Immunisation aims to minimise the effect of changes in interest rates on the difference between their present values.
 
 $$
 V_{\text{net}}(r)=V_A(r)-V_L(r)
