@@ -57,7 +57,6 @@ $$
 
 Here, $s_{n_1}$ and $s_{n_2}$ are the spot rates for the corresponding maturities.
 
-*My example*
 
 *My example*
 
