@@ -63,3 +63,45 @@ $$
 Yes. The society has £205.17 left in today's money.
 
 *Solved Exercises*
+
+Exercise 2
+
+$i=2\%$. Find the range of $r$ for which the approximation error is below $0.0001$.
+
+$$
+r_{real}=\frac{1+r}{1.02}-1=\frac{r-0.02}{1.02}
+$$
+
+$$
+|\frac{r-0.02}{1.02}-(r-0.02)| < 0.0001
+$$
+
+$$
+\frac{0.02}{1.02}|r-0.02| < 0.0001
+$$
+
+$$
+|r-0.02| < 0.0051
+$$
+
+$$
+1.49\% < r < 2.51\%
+$$
+
+Exercise 6
+
+$r_A=23.4\%$, $r_B=23.5\%$, $r_C=24.2\%$. Find the lowest effective interest rate.
+
+$$
+A=(1+\frac{0.234}{365})^{365}-1=26.355\%
+$$
+
+$$
+B=(1+\frac{0.235}{12})^{12}-1=26.204\%
+$$
+
+$$
+C=24.2\%
+$$
+
+Company C offers the lowest effective interest rate.
