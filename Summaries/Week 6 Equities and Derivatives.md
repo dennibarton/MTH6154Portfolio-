@@ -123,3 +123,5 @@ $$
 $$
 r=-\frac{\ln(14/30)}{10}=7.62\%
 $$
+
+## [Excel Project](../Excel%20Projects/Week%206%20Equities.xlsx)
