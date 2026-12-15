@@ -165,3 +165,5 @@ $$
 $$
 SD(X)=\sqrt{0.011219}=0.10592
 $$
+
+## [Excel Project](../Excel%20Projects/Week%205%20Stochastic%20Rates.xlsx)
