@@ -193,3 +193,5 @@ $$
 $$
 
 First-order immunisation is impossible because the durations cannot match.
+
+## [Excel Project](../Excel%20Projects/Week%203%20Immunisation.xlsx)
