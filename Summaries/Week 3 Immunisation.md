@@ -40,7 +40,7 @@ $$
 
 Here, $V'(r)$ and $V''(r)$ are the first and second derivatives of present value with respect to the interest rate.
 
-To achieve Redington immunisation, our assets and liabilities must have equal present values and effective durations. The convexity of our assets must also be greater than or equal to that of our liabilities.
+Redington immunisation is when assets and liabilities have equal present values and effective durations. The convexity of our assets must also be greater than or equal to that of our liabilities.
 
 $$
 V_A=V_L
