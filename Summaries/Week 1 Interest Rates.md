@@ -105,3 +105,5 @@ C=24.2\%
 $$
 
 Company C offers the lowest effective interest rate.
+
+## [Excel Project](../Excel%20Projects/Week%201%20Interest%20Rates.xlsx)
