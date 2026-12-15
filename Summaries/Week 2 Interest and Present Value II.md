@@ -46,3 +46,51 @@ Yes. At 8%, the savings are worth £8,612.36 today, which is £112.36 more than 
 
 *Solved Exercises*
 
+Exercise 1
+
+$P=1000$, $C_2=500$, $C_4=750$. Find the IRR.
+
+$$
+1000=\frac{500}{(1+r)^2}+\frac{750}{(1+r)^4}
+$$
+
+Let $x=(1+r)^2$.
+
+$$
+1000x^2=500x+750
+$$
+
+$$
+4x^2-2x-3=0
+$$
+
+$$
+x=\frac{1+\sqrt{13}}{4}=1.15139
+$$
+
+$$
+r=\sqrt{1.15139}-1\approx7.30\%
+$$
+
+Exercise 3
+
+$P=12000$, $r=6\%$, $n=36$. Find the monthly repayment $M$.
+
+$$
+i=\frac{0.06}{12}=0.005
+$$
+
+$$
+12000=M\frac{1-(1.005)^{-36}}{0.005}
+$$
+
+$$
+M=\frac{12000(0.005)}{1-(1.005)^{-36}}
+$$
+
+$$
+M\approx365.06
+$$
+
+The monthly repayment is £365.06.
+
