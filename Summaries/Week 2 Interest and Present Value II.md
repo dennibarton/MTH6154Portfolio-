@@ -94,3 +94,4 @@ $$
 
 The monthly repayment is £365.06.
 
+## [Excel Project](../Excel%20Projects/Week%202%20Present%20Value.xlsx)
