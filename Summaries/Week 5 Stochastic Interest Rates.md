@@ -89,3 +89,79 @@ Here, $\Phi$ is the cumulative distribution function of the standard normal dist
 The probability of exceeding £1,200 is 28.84%.
 
 *Solved Exercises*
+
+Exercise 2
+
+$R=3\%$ with probability $0.3$ and $R=3.5\%$ with probability $0.7$. Find $E(R)$, $e^{E(R)}$ and $E(e^R)$.
+
+$$
+E(R)=0.3(0.03)+0.7(0.035)=0.0335
+$$
+
+$$
+e^{E(R)}=e^{0.0335}=1.034067
+$$
+
+$$
+E(e^R)=0.3e^{0.03}+0.7e^{0.035}=1.034070
+$$
+
+$$
+E(e^R)>e^{E(R)}
+$$
+
+This is due to the convexity of the exponential function.
+
+Exercise 5
+
+$X\sim LogNormal(\mu,\sigma^2)$. Find the distribution of $X^2$, its expected value and the variance of $X$.
+
+$$
+X=e^Y,\quad Y\sim N(\mu,\sigma^2)
+$$
+
+$$
+X^2=e^{2Y}
+$$
+
+$$
+2Y\sim N(2\mu,4\sigma^2)
+$$
+
+$$
+X^2\sim LogNormal(2\mu,4\sigma^2)
+$$
+
+$$
+E(X)=e^{\mu+\sigma^2/2}
+$$
+
+$$
+E(X^2)=e^{2\mu+2\sigma^2}
+$$
+
+$$
+Var(X)=E(X^2)-E(X)^2
+$$
+
+$$
+=e^{2\mu+2\sigma^2}-e^{2\mu+\sigma^2}
+$$
+
+$$
+=e^{2\mu+\sigma^2}(e^{\sigma^2}-1)
+$$
+
+Substituting $\mu=0.05$ and $\sigma=0.1$
+
+$$
+E(X)=e^{0.055}=1.05654
+$$
+
+$$
+Var(X)=e^{0.11}(e^{0.01}-1)=0.011219
+$$
+
+$$
+SD(X)=\sqrt{0.011219}=0.10592
+$$
