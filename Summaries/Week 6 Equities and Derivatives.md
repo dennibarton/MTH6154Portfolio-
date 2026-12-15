@@ -83,3 +83,43 @@ $$
 The fair price of the call option is £10.
 
 *Solved Exercises*
+
+Exercise 3
+
+$C$ call price, $P$ put price, $K$ strike price, $T$ expiry. Find put-call parity under continuous compounding.
+
+$$
+D(T)=e^{-rT}
+$$
+
+$$
+P+S(0)=C+KD(T)
+$$
+
+$$
+P+S(0)=C+Ke^{-rT}
+$$
+
+Exercise 4
+
+$S(0)=12$, $T=10$, $K=30$, $C=12.5$, $P=14.5$. Find $r$.
+
+$$
+P+S(0)=C+Ke^{-rT}
+$$
+
+$$
+14.5+12=12.5+30e^{-10r}
+$$
+
+$$
+e^{-10r}=\frac{14}{30}
+$$
+
+$$
+-10r=\ln(\frac{14}{30})
+$$
+
+$$
+r=-\frac{\ln(14/30)}{10}=7.62\%
+$$
