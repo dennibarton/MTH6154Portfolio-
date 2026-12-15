@@ -34,8 +34,6 @@ Here, $a_i$ is the payment we receive $t_i$ years after investing.
 
 *My example*
 
-My example
-
 A print studio could pay £8,500 today for a new machine. It would save £2,300 in printing costs in year 1, £2,450 in year 2, £2,650 in year 3 and £3,100 in year 4. Is it worth buying if the studio wants an 8% annual return?
 
 $$
