@@ -54,4 +54,32 @@ $$
 
 *My example*
 
+An investor buys a European call option with a strike price of £50, expiring in one year. The share price at expiry will be either £65 or £45, with risk-neutral probabilities of 70% and 30% respectively.
+
+If the annual risk-free interest rate is 5%, what is the fair price of the option today?
+
+Each possible outcome,
+
+$$
+\max(65-50,0)=15
+$$
+
+$$
+\max(45-50,0)=0
+$$
+
+Exp Payoff is
+
+$$
+\widetilde{E}[\text{Payoff}]=0.7(15)+0.3(0)=10.50
+$$
+
+Discount payoffs,
+
+$$
+V_0=\frac{10.50}{1.05}=10
+$$
+
+The fair price of the call option is £10.
+
 *Solved Exercises*
