@@ -58,4 +58,34 @@ $$
 
 *My example*
 
+A student invests £1,000 for 4 years. The annual growth factors are independent and log-normally distributed. What is the probability that the investment exceeds £1,200 if the growth factor follows:
+
+$$
+1+R_i\sim\mathrm{LogNormal}(0.04,0.02^2)
+$$
+
+After 4 years, the accumulated growth factor is
+
+$$
+S_4\sim\mathrm{LogNormal}(4(0.04),4(0.02^2))
+$$
+
+$$
+S_4\sim\mathrm{LogNormal}(0.16,0.0016)
+$$
+
+We need the investment to grow by more than 20%.
+
+$$
+P(S_4>1.2)=1-\Phi\left(\frac{\ln(1.2)-0.16}{\sqrt{0.0016}}\right)
+$$
+
+$$
+=1-\Phi(0.558)=0.2884
+$$
+
+Here, $\Phi$ is the cumulative distribution function of the standard normal distribution.
+
+The probability of exceeding £1,200 is 28.84%.
+
 *Solved Exercises*
