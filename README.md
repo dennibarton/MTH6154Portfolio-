@@ -23,3 +23,7 @@ This Repository consists of a Summary of teaching weeks 1-6, a self-made example
 - [Week 4](Excel%20Projects/Week%204%20Bonds.xlsx)
 - [Week 5](Excel%20Projects/Week%205%20Stochastic%20Rates.xlsx)
 - [Week 6](Excel%20Projects/Week%206%20Equities.xlsx)
+
+## AI Use Statement
+
+ChatGPT 6.3 Astra was used to write equations by transcribing written math, structure the GitHub Repo (Create ToC/hyperlinks/etc)
