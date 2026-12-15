@@ -89,3 +89,107 @@ $$
 Since $5>4$, all three conditions are satisfied and Redington immunisation is achieved.
 
 *Solved Exercises*
+
+Exercise 2
+
+$r=4\%$ compounded continuously. Find the present value, duration, effective duration and convexity.
+
+**a)** $C_2=1000$, $C_3=500$.
+
+$$
+V_A=1000e^{-0.08}+500e^{-0.12}=1366.58
+$$
+
+$$
+\tau_A=\nu_A=\frac{2(1000)e^{-0.08}+3(500)e^{-0.12}}{1366.58}
+$$
+
+$$
+\tau_A=\nu_A\approx2.32
+$$
+
+$$
+c_A=\frac{2^2(1000)e^{-0.08}+3^2(500)e^{-0.12}}{1366.58}
+$$
+
+$$
+c_A\approx5.62
+$$
+
+**b)** $L_3=1500$, $L_4=1500$.
+
+$$
+V_L=1500e^{-0.12}+1500e^{-0.16}=2608.60
+$$
+
+$$
+\tau_L=\nu_L=\frac{3(1500)e^{-0.12}+4(1500)e^{-0.16}}{2608.60}
+$$
+
+$$
+\tau_L=\nu_L\approx3.49
+$$
+
+$$
+c_L=\frac{3^2(1500)e^{-0.12}+4^2(1500)e^{-0.16}}{2608.60}
+$$
+
+$$
+c_L\approx12.43
+$$
+
+Exercise 3
+
+$r=7\%$, $L_{10}=20$, $L_{15}=40$. Find the 25-year bond repayment $P$ and bank deposit $Q$ required for immunisation. All amounts are in millions.
+
+Matching present values
+
+$$
+V_L=20e^{-0.7}+40e^{-1.05}=23.9292
+$$
+
+$$
+Pe^{-1.75}+Q=23.9292
+$$
+
+Matching durations
+
+$$
+25Pe^{-1.75}=10(20)e^{-0.7}+15(40)e^{-1.05}
+$$
+
+$$
+25Pe^{-1.75}=309.2797
+$$
+
+$$
+P=\frac{309.2797}{25e^{-1.75}}=71.19
+$$
+
+$$
+Q=23.9292-71.19e^{-1.75}\approx11.56
+$$
+
+Checking convexities
+
+$$
+c_A=\frac{25^2Pe^{-1.75}}{23.9292}\approx323.12
+$$
+
+$$
+c_L=\frac{10^2(20)e^{-0.7}+15^2(40)e^{-1.05}}{23.9292}\approx173.12
+$$
+
+Since $c_A>c_L$, Redington immunisation is achieved.
+
+Using 5-year bonds instead
+
+$$
+\tau_L=\frac{309.2797}{23.9292}=12.92
+$$
+
+$$
+\tau_A\leq5 < 12.92
+$$
+
+First-order immunisation is impossible because the durations cannot match.
