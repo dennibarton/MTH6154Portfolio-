@@ -56,4 +56,36 @@ $$
 
 *My example*
 
+A theatre needs £1,000 in 2 years for new lighting. Can it achieve Redington immunisation using 1-year and 3-year zero-coupon bonds at 5% interest compounded continuously?
+
+The present value of the liability is
+
+$$
+V_L=1000e^{-0.05(2)}=904.84
+$$
+
+To match the present values, we invest £904.84 equally between both bonds.
+
+$$
+V_A=\frac{904.84}{2}+\frac{904.84}{2}=904.84
+$$
+
+We check whether the durations match.
+
+$$
+\tau_A=\frac{1(452.42)+3(452.42)}{904.84}=2=\tau_L
+$$
+
+Finally, we compare the convexities.
+
+$$
+c_A=\frac{1^2(452.42)+3^2(452.42)}{904.84}=5
+$$
+
+$$
+c_L=2^2=4
+$$
+
+Since $5>4$, all three conditions are satisfied and Redington immunisation is achieved.
+
 *Solved Exercises*
