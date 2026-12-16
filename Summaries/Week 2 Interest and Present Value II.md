@@ -93,3 +93,5 @@ $$
 The monthly repayment is £365.06.
 
 ## [Excel Project](../Excel%20Projects/Week%202%20Present%20Value.xlsx)
+
+The sheet uses [Bovince’s estimated annual savings of £27,150](https://p2infohouse.org/ref/24/23106.pdf#page=14) for four years to calculate NPV in `E5` at the [July 1997 Bank Rate](https://www.bankofengland.co.uk/boeapps/database/Bank-Rate.asp) in `B9`.

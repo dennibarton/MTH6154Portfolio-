@@ -129,3 +129,5 @@ f_{1,3}=\sqrt{\frac{0.931}{0.785}}-1=8.90\%
 $$
 
 ## [Excel Project](../Excel%20Projects/Week%204%20Bonds.xlsx)
+
+Change [Hightown’s £100 bond price](https://www.rns-pdf.londonstockexchange.com/rns/1756T_-2017-10-10.pdf) in `B8` to see how the yield to maturity changes in `E8`.

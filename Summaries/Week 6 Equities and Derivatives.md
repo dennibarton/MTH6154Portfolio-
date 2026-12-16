@@ -125,3 +125,5 @@ r=-\frac{\ln(14/30)}{10}=7.62\%
 $$
 
 ## [Excel Project](../Excel%20Projects/Week%206%20Equities.xlsx)
+
+Cells `G8:G9` compare profits with and without an [Apple $230 put](https://chartexchange.com/symbol/opra-aapl20251017p230/historical/) using [17 January](https://fire.bothub.chat/en/ticker/us/AAPL/history?p=5y) and [17 October 2025](https://ca.finance.yahoo.com/quote/AAPL/history/) closing prices converted at [1.2181 USD per pound](https://fred.stlouisfed.org/data/DEXUSUK).

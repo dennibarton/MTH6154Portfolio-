@@ -107,3 +107,5 @@ $$
 Company C offers the lowest effective interest rate.
 
 ## [Excel Project](../Excel%20Projects/Week%201%20Interest%20Rates.xlsx)
+
+The sheet compares [Metro Bank’s one-year savings rate](https://www.metrobankonline.co.uk/globalassets/fixed-term-savings-iis-11.01.24-to-06.03.24.pdf) in `B5` with [UK inflation](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/january2025) to show how much is left in `E7` after buying a [Canon EOS R50](https://www.canon.co.uk/store/canon-eos-r50-mirrorless-camera-body-black/5811C030/).

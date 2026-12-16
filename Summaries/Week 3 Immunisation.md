@@ -195,3 +195,5 @@ $$
 First-order immunisation is impossible because the durations cannot match.
 
 ## [Excel Project](../Excel%20Projects/Week%203%20Immunisation.xlsx)
+
+The surplus in `E8` shows whether two bonds cover a bill based on [Hightown’s £102 payment](https://www.rns-pdf.londonstockexchange.com/rns/1756T_-2017-10-10.pdf) when the [10-year gilt rate](https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?CSVF=TT&DAT=RNG&FD=1&FM=Jan&FNY=Y&FY=2010&Filter=N&FromSeries=1&SeriesCodes=IUMMNZC&TD=11&TM=May&TY=2025&ToSeries=50&Travel=NIxAZxSUx&UsingCodes=Y&VPD=Y&html.x=66&html.y=26&title=IUMMNZC) in `B7` changes.

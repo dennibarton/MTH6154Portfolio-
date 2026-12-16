@@ -167,3 +167,5 @@ SD(X)=\sqrt{0.011219}=0.10592
 $$
 
 ## [Excel Project](../Excel%20Projects/Week%205%20Stochastic%20Rates.xlsx)
+
+Press F9 to simulate four years of growth on the [£20,000 ISA allowance](https://www.gov.uk/government/statistics/annual-savings-statistics-2026/annual-savings-statistics-background-and-methodology) using the [2022–25 Bank Rate range](https://www.bankofengland.co.uk/boeapps/database/Bank-Rate.asp) and compare the average, lowest and highest balances in `F4:F6`.
