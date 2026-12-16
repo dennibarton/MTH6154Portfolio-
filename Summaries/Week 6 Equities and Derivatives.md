@@ -4,7 +4,7 @@
 
 *Summary*
 
-A derivative is a financial contract whose value depends on another asset, such as a share. Derivatives can be used to reduce risk through hedging or to profit from expected price movements.
+A derivative is a financial contract, where its value is based on the price of an underlying asset and can be traded under special agreements .
 
 A forward contract is an agreement to buy or sell an asset at a fixed price on a future date. For a non-dividend-paying share, the fair forward price is
 
