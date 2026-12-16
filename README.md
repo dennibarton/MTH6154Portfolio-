@@ -26,4 +26,4 @@ This Repository consists of a Summary of teaching weeks 1-6, a self-made example
 
 ## AI Use Statement
 
-ChatGPT 6.3 Astra was used to write equations by transcribing written math, structure the GitHub Repo (Create ToC/hyperlinks/etc)
+ChatGPT 6.3 Astra was used to write equations by transcribing written math, structure the GitHub Repo (Create ToC/hyperlinks/etc), find data
